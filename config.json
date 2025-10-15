@@ -1,0 +1,5 @@
+{
+    "session_date_key": "Expires",
+    "session_date_format": "EEE, dd MMM yyyy HH:mm:ss",
+    "session_key": "session_id"
+}
