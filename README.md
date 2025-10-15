@@ -110,7 +110,7 @@ To update values:
 ## 👨‍💻 Maintained By
 **LeanSoft Maroc**  
 🧠 Project Lead: Mohamed Motaouakkel  
-🌐 [leansoftmaroc.com](https://leansoftmaroc.com)
+🌐 [leansoft.ma](https://leansoft.ma)
 
 ---
 
