@@ -2,5 +2,8 @@
     "session_date_key": "Expires",
     "session_date_format": "EEE, dd MMM yyyy HH:mm:ss",
     "session_key": "session_id",
-    "locale" : "en_US"
+    "locale" : "en_US",
+    "base_url": "https://freshexpress.odoo.com",
+    "db_name": "freshexpress-prod-22970862",
+    "port": 443
 }
